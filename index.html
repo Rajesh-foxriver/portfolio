@@ -1068,12 +1068,12 @@ body::after{content:"";position:fixed;inset:-50%;z-index:9998;pointer-events:non
   const SCENES = {
     maze:{region:'full', alpha:.35, wander:true, random:true},
     crowd:{region:'full', alpha:.6, wander:true, random:true},
-    arrow:{region:'side', alpha:1},
+    arrow:{region:'sideS', alpha:1},
     pylon:{region:'side', alpha:1},
-    journey:{region:'side', alpha:1},
-    picto:{region:'side', alpha:1},
-    plan:{region:'side', alpha:1},
-    totem:{region:'side', alpha:1, spin:true},
+    journey:{region:'sideS', alpha:1},
+    picto:{region:'sideS', alpha:1},
+    plan:{region:'sideS', alpha:1},
+    totem:{region:'sideS', alpha:1, spin:true},
     grid:{region:'full', alpha:.14, grid:true},
     mono:{region:'side', alpha:.9},
     hello:{region:'top', alpha:1}
@@ -1089,7 +1089,9 @@ body::after{content:"";position:fixed;inset:-50%;z-index:9998;pointer-events:non
     if (kind === 'full') return {x:0, y:0, w:W, h:H};
     if (kind === 'hero') return m ? {x:W*.05, y:H*.14, w:W*.9, h:H*.44} : {x:W*.04, y:H*.13, w:W*.92, h:H*.62};
     if (kind === 'top')  return m ? {x:W*.185, y:H*.095, w:W*.63, h:H*.1} : {x:W*.178, y:H*.18, w:W*.644, h:H*.28}; // original placement, 30% smaller (raised on phones to clear the text)
-    return m ? {x:W*.06, y:H*.1, w:W*.88, h:H*.4} : {x:W*.46, y:H*.1, w:W*.5, h:H*.8};
+    const r = m ? {x:W*.06, y:H*.1, w:W*.88, h:H*.4} : {x:W*.46, y:H*.1, w:W*.5, h:H*.8};
+    if (kind === 'sideS'){ const k = .8; return {x:r.x + r.w*(1-k)/2, y:r.y + r.h*(1-k)/2, w:r.w*k, h:r.h*k}; } // 20% smaller, same centre
+    return r;
   }
 
   /* --- drawing helpers for the offscreen stencils (white = ink dots, red = accent dots) --- */
