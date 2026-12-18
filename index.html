@@ -86,7 +86,7 @@ main{position:relative;z-index:1}
 .byhand{display:block}
 .bh-top{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(28px,4vh,48px)}
 .bh-ideas{list-style:none;border-top:1px solid var(--rule)}.bh-ideas li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:.9375rem;color:var(--muted)}.bh-ideas b{font-weight:500;color:var(--ink)}
-.bh-hero{position:relative;margin:0 0 clamp(40px,7vh,80px);border-radius:10px;overflow:hidden;aspect-ratio:16/9}.bh-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.bh-hero{position:relative;margin:0 0 clamp(40px,7vh,80px);border-radius:10px;overflow:hidden;aspect-ratio:16/9}.bh-hero img,.bh-hero video{width:100%;height:100%;object-fit:cover;display:block}
 .bh-hero figcaption{position:absolute;left:14px;bottom:14px;font-size:.8125rem;background:var(--bg);color:var(--ink);padding:6px 12px;border-radius:99px}
 .bh-tag{position:absolute;transform:translateY(-50%);margin-left:18px;font-size:.8125rem;background:var(--accent);color:var(--on-accent);padding:4px 11px;border-radius:99px;white-space:nowrap}
 .bh-tag::before{content:"";position:absolute;left:-18px;top:50%;width:18px;height:1px;background:var(--accent)}.bh-tag::after{content:"";position:absolute;left:-21px;top:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:var(--accent)}
@@ -728,8 +728,7 @@ body::after{content:"";position:fixed;inset:-50%;z-index:9998;pointer-events:non
     <p class="p rv d1">Before a grid, before a screen, there is a page. A dot and one body shape, pushed through sharp edges, curves, cuts and joints until it says something. The best ideas are found by hand, then refined into a system.</p></div>
     <ul class="bh-ideas rv d1"><li><b>Sharp edges</b><span>became Faceted</span></li><li><b>Curved hand form</b><span>became Fluid and Dynamic</span></li><li><b>Mechanical joints</b><span>became Mechanical</span></li><li><b>Rectangle + triangle</b><span>became Geometric</span></li></ul>
   </div>
-  <figure class="bh-hero rv d1"><img src="assets/img/sketchbook.jpg" alt="Open grid sketchbook with ink sketches of a person pictogram drawn many ways: sharp, curved, mechanical and geometric, beside two pens" width="1800" height="1012" loading="lazy">
-    <span class="bh-tag" style="left:46%;top:72%">sharp edges</span><span class="bh-tag" style="left:63%;top:49%">curved hand form</span><span class="bh-tag" style="left:74%;top:33%">rectangle + triangle</span><span class="bh-tag" style="left:63%;top:86%">mechanical</span>
+  <figure class="bh-hero rv d1"><video src="assets/media/by-hand-ten-ways.mp4" poster="assets/img/sketchbook.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Film: one person pictogram idea sketched ten ways in a notebook, then the six Snapline families"></video>
     <figcaption>Sketchbook, 2026 · one idea, drawn ten ways</figcaption></figure>
   <div class="bh-step rv"><div><i>01</i><h3>Sketch</h3><p>Earlier families started the same way: quick marks on dotted paper.</p></div>
     <div class="bh-strip"><figure><img src="assets/img/s-sketch.jpg" alt="Hand sketches of restroom, family and accessible pictograms on dotted paper" loading="lazy"><figcaption>Modular</figcaption></figure><figure><img src="assets/img/sketch.jpg" alt="Hand sketches of geometric figures, a pram, a cup, a bag and a hanger on dotted paper" loading="lazy"><figcaption>Geometric</figcaption></figure></div></div>
